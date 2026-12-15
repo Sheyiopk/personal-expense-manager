@@ -1,0 +1,6 @@
+print("======================================")
+print("  PERSONAL EXPENSE MANAGEMENT SYSTEM ")
+print("======================================")
+print()
+print()
+print("Welcome to your personal expense manager!")

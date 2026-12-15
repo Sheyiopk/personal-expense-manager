@@ -1,0 +1,47 @@
+# Python cache directories and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.ENV/
+env.bak/
+venv.bak/
+ENV.bak/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Exclude specific folders (recommended)
+finances/
+personal_expenses/
+private_data/
+
+# Exclude specific file names
+budget.csv
+tax_records.pdf
+
+
+
+# Exclude all spreadsheets or financial formats
+*.xlsx 
+*.xls
+*.ofx
+*.qfx
