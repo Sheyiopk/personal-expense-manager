@@ -38,10 +38,3 @@ private_data/
 budget.csv
 tax_records.pdf
 
-
-
-# Exclude all spreadsheets or financial formats
-*.xlsx 
-*.xls
-*.ofx
-*.qfx
